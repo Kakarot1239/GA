@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Arena</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial;
+
+  background-image: url("https://raw.githubusercontent.com/itszavoo/icon/main/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ICONS */
+.icon {
+  position: absolute;
+  width: 70px;
+  z-index: 10;
+  filter: drop-shadow(0 0 8px rgba(255,255,255,0.3));
+}
+
+.icon1 { top: 15px; left: 15px; }
+.icon2 { bottom: 15px; left: 15px; }
+.icon3 { bottom: 15px; right: 15px; }
+
+/* WATERMARK */
+.watermark {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: black;
+}
+
+/* CENTER UI */
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background: black;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ICONS -->
+<img src="https://raw.githubusercontent.com/itszavoo/icon/main/ga.png" class="icon icon1">
+<img src="https://raw.githubusercontent.com/itszavoo/icon/main/moku.png" class="icon icon2">
+<img src="https://raw.githubusercontent.com/itszavoo/icon/main/star.png" class="icon icon3">
+
+<div class="watermark">made by zavo</div>
+
+<div class="center">
+  <h1>Grand Arena Trials ⚔️</h1>
+  <p>Only the strongest qualify</p>
+  <button>Enter Arena</button>
+</div>
+
+</body>
+</html>
